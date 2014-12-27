@@ -1,0 +1,22 @@
+Forest Survey
+SURVEY NAME: BishopWAS
+SURVEY DATE: 4 2 2000  COMMENT:From Bishopswood BM
+SURVEY TEAM: 
+16 acre wood
+DECLINATION:    0.00  FORMAT: DMMDLRUDLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+        BWBM         SAW1     1.31     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#  Bishopswood Bench Mark
+        SAW1         SAW2    43.34    29.50     3.50     0.00     0.00     0.00     0.00
+        SAW2         SAW3    46.36   353.00     5.00     0.00     0.00     0.00     0.00
+        SAW3         SAW4    23.98   358.00     5.50     0.00     0.00     0.00     0.00
+        SAW4         SAW5    17.45   351.00     4.50     0.00     0.00     0.00     0.00
+        SAW5         SAW6    42.13   282.00    -1.00     0.00     0.00     0.00     0.00
+        SAW6         SAW7     8.23   337.50     1.00     0.00     0.00     0.00     0.00
+        SAW7         SAW8    27.72   263.00    -5.50     0.00     0.00     0.00     0.00
+        SAW8           S1    15.88   279.00   -20.00     0.00     0.00     0.00     0.00  #| #
+        SAW8         SAW9    10.40   189.50    -5.50     0.00     0.00     0.00     0.00
+        SAW9           S2     4.53   206.00   -40.00     0.00     0.00     0.00     0.00
+
+

@@ -1,0 +1,18 @@
+Westington Hill Stone Mine
+SURVEY NAME: Westington13
+SURVEY DATE: 6 16 2002  COMMENT:10 Station Loop
+SURVEY TEAM: 
+Jonathan Maisey. Pete Turier
+DECLINATION:    0.00  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         W10         W10A    15.35    70.00     2.00     0.00     0.00     0.00     0.00
+        W10A         W10B    10.50   360.00     4.00     0.00     0.00     0.00     0.00
+        W10B         W10C    20.80   320.00     2.00     0.00     0.00     0.00     0.00
+        W10C         W10D    42.98   333.00     0.50     0.00     0.00     0.00     0.00
+        W10B         W10E    21.92    56.00     8.00     0.00     0.00     0.00     0.00
+        W10E         W10F    20.93   171.00     5.00     0.00     0.00     0.00     0.00
+        W10F         W10A    31.82    25.00     7.00     0.00     0.00     0.00     0.00
+
+

@@ -1,0 +1,25 @@
+Slaughter Catchment Survey
+SURVEY NAME: Hoarthorns1
+SURVEY DATE: 8 8 1975  COMMENT:Hoarthornsd Wood Swallet
+SURVEY TEAM: 
+David Underhill,Andy Hall &DP
+DECLINATION:   -8.00  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         HWS         HWS1     9.12    34.00   -17.00     0.00     0.00     0.00     0.00  Entrance
+        HWS1         HWS2    12.30   235.00   -74.00     0.00     0.00     0.00     0.00
+        HWS2         HWS3     2.40   351.00   -33.00     0.00     0.00     0.00     0.00
+        HWS3         HWS4    15.62   323.00   -67.50     0.00     0.00     0.00     0.00  20m Rift Pitch
+        HWS4         HWS5    27.99   320.00   -77.00     0.00     0.00     0.00     0.00
+        HWS5         HWS6     4.59   268.00     0.00     0.00     0.00     0.00     0.00
+        HWS6         HWS7    20.18    31.00   -73.50     0.00     0.00     0.00     0.00
+        HWS7         HWS8    15.98   279.00   -51.00     0.00     0.00     0.00     0.00
+        HWS8         HWS9     4.56   291.00     0.00     0.00     0.00     0.00     0.00
+        HWS9        HWS10     4.46   287.00     0.00     0.00     0.00     0.00     0.00
+       HWS10        HWS11     5.15     6.00    50.00     0.00     0.00     0.00     0.00
+       HWS11        HWS12    23.33     6.00    57.50     0.00     0.00     0.00     0.00  Boulder Chamber / Infill
+       HWS11        HWS13    13.12    95.00     0.00     0.00     0.00     0.00     0.00
+       HWS10        HWS14     1.31     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#  LOwest Point of Rift
+
+

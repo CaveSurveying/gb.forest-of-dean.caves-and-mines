@@ -1,0 +1,24 @@
+Slaughter Resurgence Catchment Survey
+SURVEY NAME: SCASS12
+SURVEY DATE: 12 23 1998  COMMENT:Spelo Sites Slaughter Catchment
+SURVEY TEAM: 
+PT
+DECLINATION:   -4.49  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         4YT          5YT     4.86     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#
+         4YT          6YT    16.40   140.00     0.00     0.00     0.00     0.00     0.00  #| #
+        04CJ     04CJOINT     4.86     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#
+         3MC        4MCFS     4.86     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#
+         5MC       6CLINK     4.86     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#
+         4CJ        5CJD1     4.86     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#
+        16CJ        BENTH     4.86     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#
+        16SL       18SLR1     4.86     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#
+        17SL       19SLR2     4.86     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#
+        14SL         16SL    24.05   127.00    -3.00     0.00     0.00     0.00     0.00
+        14SL         17SL    30.51    84.00     8.00     0.00     0.00     0.00     0.00
+          D8          D13    34.78    72.50   -26.00     0.00     0.00     0.00     0.00
+         D13         Drop    18.70   166.50    -1.00     0.00     0.00     0.00     0.00
+
+

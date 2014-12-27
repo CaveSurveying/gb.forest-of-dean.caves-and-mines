@@ -1,0 +1,28 @@
+Ban-y-gor
+SURVEY NAME: Ban4S.
+SURVEY DATE: 12 28 1985  COMMENT:Entrance - Resurgence
+SURVEY TEAM: 
+Paul Taylor. Colin Anderson
+DECLINATION:   -6.26  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+    Ban1.Ent        BanS1    98.43   205.50    -6.00     0.00     0.00     0.00     0.00  Ban-y-gor Entrance
+       BanS1        BanS2    24.93   211.50    11.00     0.00     0.00     0.00     0.00
+       BanS2        BanS3    63.98   201.00    -5.50     0.00     0.00     0.00     0.00
+       BanS3        BanS4    80.38   225.25   -12.50     0.00     0.00     0.00     0.00
+       BanS4        BanS5    35.10   216.75     3.50     0.00     0.00     0.00     0.00
+       BanS5        BanS6    22.31   191.50     5.00     0.00     0.00     0.00     0.00
+       BanS6        BanS7    50.52   217.00    -9.00     0.00     0.00     0.00     0.00
+       BanS7        BanS8    75.13   201.50    -3.00     0.00     0.00     0.00     0.00
+       BanS8        BanS9    16.57   208.00    20.00     0.00     0.00     0.00     0.00
+       BanS9       BanS10    60.70   213.50    -5.00     0.00     0.00     0.00     0.00
+      BanS10       BanS11    94.49   210.50     2.00     0.00     0.00     0.00     0.00
+      BanS11       BanS12    34.45   247.50    -9.00     0.00     0.00     0.00     0.00
+      BanS12       BanS13    36.09   220.25     0.00     0.00     0.00     0.00     0.00
+      BanS13       BanS14    30.84   196.00    -3.00     0.00     0.00     0.00     0.00
+      BanS14       BanS15    80.71   223.50    -1.00     0.00     0.00     0.00     0.00  Corner of Old Pumping Station Buuilding
+      BanS15       BanS16    24.28   301.00    -4.50     0.00     0.00     0.00     0.00
+      BanS16    BanS17Res    33.46   233.00    -9.50     0.00     0.00     0.00     0.00  Edge of Brick Tower at Resurgence
+
+

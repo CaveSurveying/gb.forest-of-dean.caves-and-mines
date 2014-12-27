@@ -1,0 +1,18 @@
+The Dropper. FoD Gloucestershire
+SURVEY NAME: Drop2
+SURVEY DATE: 12 1 2004  COMMENT:Lower Shaft
+SURVEY TEAM: 
+GJ. John Forster. PT
+DECLINATION:   -3.53  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+        DU20         DU21     4.58     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#  Base of Shaft 3 Lump of protuding Limestone
+        DU21         DU22     3.95   115.00   -41.00     0.00     0.00     0.00     0.00
+        DU22         DU23     4.11     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#
+        DU23         DU24     3.23   158.00     1.50     0.00     0.00     0.00     0.00
+        DU24         DU25    14.04     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#
+        DU25         DU26     4.04   134.00    13.00     0.00     0.00     0.00     0.00  Point of Rock below scaffolding Pole.
+        DU26         DU27    12.98     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#  Floor Level Shaft 4
+
+

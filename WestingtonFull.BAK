@@ -1,0 +1,281 @@
+Westington Hill Stone Mine
+SURVEY NAME: Westington1
+SURVEY DATE: 8 13 1993  COMMENT:Entrance
+SURVEY TEAM: 
+Maurice Febry. Jonathan Maisey
+DECLINATION:   -5.27  FORMAT: DMMDLRUDLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+          W0           W1     9.84   189.00    -5.00     1.00     0.00     0.00     0.00  0 = Start Station Outside Mine
+          W1           W2     7.22   136.00   -65.00     0.00     0.00     0.00     0.00  2= Mine Entrance
+          W2           W3    10.33   288.00   -10.00     0.00     0.00     0.00     0.00
+          W3           W4    14.93   209.00   -35.00     0.00     0.00     0.00     0.00
+          W4           W5    15.75   262.00    20.00     0.00     0.00     0.00     0.00
+          W5           W6     9.84   186.00   -15.50     0.00     0.00     0.00     0.00
+          W6           W7    36.25   157.00    12.00     0.00     0.00     0.00     0.00
+          W7           W8    24.93    48.50    11.00     0.00     0.00     0.00     0.00
+          W8           W9    35.43   159.00   -24.00     0.00     0.00     0.00     0.00
+          W9          W10    46.92   269.00    12.50     0.00     0.00     0.00     0.00
+         W10           W7    16.90    32.00    -1.00     0.00     0.00     0.00     0.00
+         W10          W11    53.15   313.00    -4.00     0.00     0.00     0.00     0.00  #| #
+         W11          W12    20.01   188.00    21.50     0.00     0.00     0.00     0.00
+         W12          W13    28.54   301.00    -6.00     0.00     0.00     0.00     0.00
+
+Westington Hill Stone Mine
+SURVEY NAME: Westington2
+SURVEY DATE: 6 17 2002  COMMENT:Loop 1
+SURVEY TEAM: 
+Pete Turier.Jonathan Maisey
+DECLINATION:   -3.84  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         W11         W11A    15.03    47.00    20.00     0.00     0.00     0.00     0.00
+        W11A         W11B    13.78   113.00     0.00     0.00     0.00     0.00     0.00
+        W11B         W11C    20.90    95.00    -3.00     0.00     0.00     0.00     0.00
+        W11C          W7A    20.18   172.00   -10.00     0.00     0.00     0.00     0.00
+         W13          W14    19.69   308.00   -25.00     0.00     0.00     0.00     0.00
+         W14          W15    47.90    74.00    20.50     0.00     0.00     0.00     0.00
+         W15          W16    18.54   188.00   -42.00     0.00     0.00     0.00     0.00
+         W16          W11     2.30   187.50     0.00     0.00     0.00     0.00     0.00
+
+Westington Hill Stone Mine
+SURVEY NAME: Westington3
+SURVEY DATE: 10 1 1993  COMMENT:Short Leg
+SURVEY TEAM: 
+Maurice Febry. Jonathan maisey
+DECLINATION:   -5.29  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         W14          W17    38.71   245.00     2.00     0.00     0.00     0.00     0.00
+         W17          W18    57.91   304.00    -3.00     0.00     0.00     0.00     0.00
+         W18          W19    62.99   274.00     0.00     0.00     0.00     0.00     0.00
+         W19          W20    34.94   309.00     0.00     0.00     0.00     0.00     0.00
+
+Westington Hill Stone Mine
+SURVEY NAME: Westington4
+SURVEY DATE: 2 25 1994  COMMENT:Main Passage
+SURVEY TEAM: 
+Maurice Febry. Jonathan Maisey
+DECLINATION:   -5.14  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         W20          W21    18.37   226.00    -3.00     0.00     0.00     0.00     0.00
+         W21          W22    12.80     7.00    -2.00     0.00     0.00     0.00     0.00
+         W22          W23    37.07   268.00     5.50     0.00     0.00     0.00     0.00
+         W20          W24    15.26    36.00     2.50     0.00     0.00     0.00     0.00
+         W24          W25    35.43     1.00     1.00     0.00     0.00     0.00     0.00
+         W25          W26    38.55    14.00    -0.50     0.00     0.00     0.00     0.00
+
+Westington Hill Stone Mine
+SURVEY NAME: Westington5
+SURVEY DATE: 4 8 1994  COMMENT:3 Legs Trip 1
+SURVEY TEAM: 
+Maurice Febry. Jonathan Maisey
+DECLINATION:   -5.14  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         W26          W27    96.78   316.50    -4.00     0.00     0.00     0.00     0.00
+         W27          W28    20.67   353.00    -1.00     0.00     0.00     0.00     0.00
+         W28          W29    91.21   322.00    -6.00     0.00     0.00     0.00     0.00
+
+Westington Hill Stone Mine
+SURVEY NAME: Westington6
+SURVEY DATE: 11 18 1994  COMMENT:3 Leg Trip 2
+SURVEY TEAM: 
+Maurice Febry.Jonathan Maisey
+DECLINATION:   -5.14  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         W29          W30    55.45    80.00     1.00     0.00     0.00     0.00     0.00
+         W30          W31    33.14   162.00     0.50     0.00     0.00     0.00     0.00
+         W31          W28    42.49   186.00     5.00     0.00     0.00     0.00     0.00
+
+Westington Hill Stone Mine
+SURVEY NAME: Westington7
+SURVEY DATE: 3 10 1995  COMMENT:Main Passage 2
+SURVEY TEAM: 
+Maurice Febry. Jonathan Maisey
+DECLINATION:   -5.00  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         W26          W32    24.11     4.00     0.00     0.00     0.00     0.00     0.00
+         W32          W33    34.45   126.00     0.00     0.00     0.00     0.00     0.00
+         W33          W26    30.02   261.00    -0.50     0.00     0.00     0.00     0.00
+         W32          W34    40.35    49.00     0.50     0.00     0.00     0.00     0.00
+         W34          W35    34.22   329.00    -2.50     0.00     0.00     0.00     0.00
+
+Westington Hill Stone Mine
+SURVEY NAME: Westington8
+SURVEY DATE: 3 24 1995  COMMENT:3 Leg Trip 3
+SURVEY TEAM: 
+Maurice Febry. Jonathan Maisey
+DECLINATION:   -5.00  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         W35          W36    41.83   336.00    -0.50     0.00     0.00     0.00     0.00
+         W36          W37     8.69    27.00    -3.00     0.00     0.00     0.00     0.00
+         W37          W38    32.32   267.00     0.00     0.00     0.00     0.00     0.00
+
+Westington Hill Stone Mine
+SURVEY NAME: Westington9
+SURVEY DATE: 8 8 1998  COMMENT:Main Passage 3
+SURVEY TEAM: 
+Maurice Febry.Jonathan Maisey.Trevor Perkins
+DECLINATION:   -4.49  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         W35          W39    10.17   180.00     1.00     0.00     0.00     0.00     0.00
+         W39          W40    39.04   224.50    11.00     0.00     0.00     0.00     0.00
+         W40          W41    16.01   224.00    -1.00     0.00     0.00     0.00     0.00
+         W41          W42    18.60   109.00    -8.00     0.00     0.00     0.00     0.00
+         W42          W43    23.26    66.50    -3.50     0.00     0.00     0.00     0.00
+         W43          W34    17.22   105.00   -11.00     0.00     0.00     0.00     0.00
+         W34          W44    33.30    13.00     1.00     0.00     0.00     0.00     0.00
+         W44          W45    37.80   340.50     6.00     0.00     0.00     0.00     0.00
+         W45          W46    13.58   299.00    -1.00     0.00     0.00     0.00     0.00
+         W46          W36    19.69   246.00   -20.00     0.00     0.00     0.00     0.00
+         W45          W47    13.12    25.00     4.00     0.00     0.00     0.00     0.00
+         W47          W48    14.30    25.00    -4.50     0.00     0.00     0.00     0.00
+         W48          W49    10.96   292.00   -12.50     0.00     0.00     0.00     0.00
+         W49          W50    26.74    43.00     7.00     0.00     0.00     0.00     0.00
+         W50          W51    22.01   153.00    -6.50     0.00     0.00     0.00     0.00
+         W51          W47    29.40   235.00     6.00     0.00     0.00     0.00     0.00
+
+Westington Hill Stone Mine
+SURVEY NAME: Westington10
+SURVEY DATE: 8 15 1998  COMMENT:Main Passage 4
+SURVEY TEAM: 
+Maurice Febry. Jonathan Maisey
+DECLINATION:   -4.49  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         W50          W52    44.85    63.50    -2.50     0.00     0.00     0.00     0.00
+         W52          W53    25.75   150.00     5.00     0.00     0.00     0.00     0.00
+         W53          W54    18.90   212.00     2.00     0.00     0.00     0.00     0.00
+         W54          W51    32.64   269.00    -5.50     0.00     0.00     0.00     0.00
+         W54          W55    17.42     3.50     0.50     0.00     0.00     0.00     0.00
+         W55          W56    15.88   207.00     6.00     0.00     0.00     0.00     0.00
+         W56          W57    21.92   267.00    -5.00     0.00     0.00     0.00     0.00
+         W57          W51    32.91   356.00    -3.50     0.00     0.00     0.00     0.00
+         W57          W58    27.89   285.00    -1.00     0.00     0.00     0.00     0.00
+         W58          W47     8.53     3.00     4.00     0.00     0.00     0.00     0.00
+         W56          W59    56.50    63.50    -2.00     0.00     0.00     0.00     0.00
+         W59          W60    27.33   152.00    16.00     0.00     0.00     0.00     0.00
+         W60          W61    18.80    32.00    -3.00     0.00     0.00     0.00     0.00
+         W61          W62    12.01    64.00    11.00     0.00     0.00     0.00     0.00
+         W62          W63    20.18   158.00    -2.00     0.00     0.00     0.00     0.00
+         W63          W64    11.75   113.50    25.00     0.00     0.00     0.00     0.00
+         W61          W59    23.98   290.00   -15.00     0.00     0.00     0.00     0.00
+
+Westington Hill Stone Mine
+SURVEY NAME: Westington11
+SURVEY DATE: 8 29 1998  COMMENT:Main Passage 5
+SURVEY TEAM: 
+Jonathan Maisey.Pete Turier.Ed Williams
+DECLINATION:   -4.49  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         W57          W65    16.47    97.50    10.00     0.00     0.00     0.00     0.00
+         W65          W66    13.43   211.50   -11.00     0.00     0.00     0.00     0.00
+         W66          W67    26.43   136.50    -3.00     0.00     0.00     0.00     0.00
+         W67          W68    36.91   171.50    -2.00     0.00     0.00     0.00     0.00
+         W68          W69    23.65    50.00    17.00     0.00     0.00     0.00     0.00
+         W69          W70    28.12    99.00    10.00     0.00     0.00     0.00     0.00
+         W69          W71    18.27   155.50    20.00     0.00     0.00     0.00     0.00
+         W68          W72    13.98   110.50    -5.00     0.00     0.00     0.00     0.00
+         W72          W73    36.71   240.00    16.00     0.00     0.00     0.00     0.00
+         W73          W74    11.84   263.00    -1.00     0.00     0.00     0.00     0.00
+         W74          W75    23.49   211.50    -2.00     0.00     0.00     0.00     0.00
+
+Westington Hill Stone Mine
+SURVEY NAME: Westington12
+SURVEY DATE: 7 12 2002  COMMENT:Main passage 6
+SURVEY TEAM: 
+Maurice Febry.Jonathan Maisey
+DECLINATION:   -3.84  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         W75          W76    23.75   238.00     1.00     0.00     0.00     0.00     0.00
+         W76          W77    16.17   235.50    -2.00     0.00     0.00     0.00     0.00
+         W77          W78    24.87   337.00    -7.00     0.00     0.00     0.00     0.00
+         W78          W76    26.90   122.00     9.00     0.00     0.00     0.00     0.00
+         W78          W79     8.27    51.00    -6.00     0.00     0.00     0.00     0.00
+         W79          W32    33.60   338.50    -6.00     0.00     0.00     0.00     0.00
+
+Westington Hill Stone Mine
+SURVEY NAME: Westington13
+SURVEY DATE: 6 16 2002  COMMENT:10 Station Loop
+SURVEY TEAM: 
+Jonathan Maisey. Pete Turier
+DECLINATION:   -3.84  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         W10         W10A    15.35    70.00    -2.00     0.00     0.00     0.00     0.00
+        W10A         W10B    10.50   360.00    -4.00     0.00     0.00     0.00     0.00
+        W10B         W10C    20.80   320.00    -2.00     0.00     0.00     0.00     0.00
+        W10C         W10D    42.98   333.00    -0.50     0.00     0.00     0.00     0.00
+        W10B         W10E    21.92    56.00    -3.00     0.00     0.00     0.00     0.00
+        W10E         W10F    20.93   171.00    -5.00     0.00     0.00     0.00     0.00
+        W10F         W10A    31.82    25.00    -7.00     0.00     0.00     0.00     0.00
+
+Westington Hill Stone Mine
+SURVEY NAME: Westington14
+SURVEY DATE: 7 12 2002  COMMENT:E Loop
+SURVEY TEAM: 
+Maurice Febry. Jonathan Maisey
+DECLINATION:   -3.84  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         W11          WE1    12.30    44.00    19.00     0.00     0.00     0.00     0.00
+         WE1          WE2     9.12   310.00    15.00     0.00     0.00     0.00     0.00
+         WE2          W11    15.75   186.50   -24.00     0.00     0.00     0.00     0.00
+         WE2          WE3    17.39    21.50    38.00     0.00     0.00     0.00     0.00
+         WE3          WE4    23.62   242.50   -32.00     0.00     0.00     0.00     0.00
+         WE4          WE5    24.38   234.50    -6.00     0.00     0.00     0.00     0.00
+         WE5          WE6    16.01   327.00     5.00     0.00     0.00     0.00     0.00
+         W72          W80    18.70   122.00    14.00     0.00     0.00     0.00     0.00
+         W80          W71    15.32     8.00     7.00     0.00     0.00     0.00     0.00
+         W80         W81A    25.10    54.00     5.00     0.00     0.00     0.00     0.00
+         W80          W81    24.44   130.00    13.00     0.00     0.00     0.00     0.00
+         W81          W82    20.01   202.00    -7.00     0.00     0.00     0.00     0.00
+         W82          W83    11.68   102.00     3.00     0.00     0.00     0.00     0.00
+         W83          W84    12.14   112.00    -3.00     0.00     0.00     0.00     0.00
+         W84          W85    16.08   121.00     1.00     0.00     0.00     0.00     0.00
+
+Westington Hill Stone Mine
+SURVEY NAME: Westington15
+SURVEY DATE: 7 22 2008  COMMENT:Surface
+SURVEY TEAM: 
+Maurice Febry. Jinathan Maisey
+DECLINATION:    0.00  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+          W0          W1S    35.27   258.00    42.00     0.00     0.00     0.00     0.00
+         W1S          W2S    12.14   259.00     0.00     0.00     0.00     0.00     0.00
+         W2S          W3S     7.97   358.00    -1.00     0.00     0.00     0.00     0.00
+         W3S          W4S    13.94   278.00     1.00     0.00     0.00     0.00     0.00
+         W4S          W5S    16.73   240.00    -2.00     0.00     0.00     0.00     0.00
+         W5S          W6S    12.30   221.00    10.00     0.00     0.00     0.00     0.00
+         W6S          W7S    17.55   141.00    -5.00     0.00     0.00     0.00     0.00
+         W7S          W8S    15.98    83.00    -3.00     0.00     0.00     0.00     0.00
+         W8S          W9S    28.44    19.00    -1.00     0.00     0.00     0.00     0.00
+         W8S         W10S    51.67   239.00     5.00     0.00     0.00     0.00     0.00
+        W10S         W11S    72.51   226.00     6.00     0.00     0.00     0.00     0.00
+        W11S         W12S    40.45   331.00     0.00     0.00     0.00     0.00     0.00
+
+

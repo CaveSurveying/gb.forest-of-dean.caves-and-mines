@@ -1,0 +1,33 @@
+Seymour Swallet
+SURVEY NAME: SeymourDig4
+SURVEY DATE: 5 3 2007  COMMENT:T - Junction to The Rat Run
+SURVEY TEAM: 
+John Forster, Gareth Jones, Paul Taylor
+DECLINATION:   -3.08  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+       SWD87        SWD93     6.22    30.50     4.00     0.00     0.00     0.00     0.00  T Junction
+       SWD93        SWD94     7.60    63.00    -9.00     0.00     0.00     0.00     0.00
+       SWD94        SWD95    12.30    91.25    38.75     0.00     0.00     0.00     0.00
+       SWD95        SWD96     4.07   263.00    18.00     0.00     0.00     0.00     0.00
+       SWD96        SWD97     2.79   337.50    27.00     0.00     0.00     0.00     0.00
+       SWD97        SWD98     6.54   311.50    32.50     0.00     0.00     0.00     0.00  Cacited Inlet
+       SWD98        SWD99     9.84   240.00    15.00     0.00     0.00     0.00     0.00
+       SWD97       SWD100    19.70   255.00    60.00     0.00     0.00     0.00     0.00
+       SWD95       SWD101     9.91   184.00     2.00     0.00     0.00     0.00     0.00
+      SWD101       SWD102    10.21    62.00   -18.50     0.00     0.00     0.00     0.00  Rat Run
+      SWD102       SWD103    12.24    91.00   -16.00     0.00     0.00     0.00     0.00
+      SWD101       SWD104     5.96     0.00    90.00     0.00     0.00     0.00     0.00  #|L#
+      SWD104       SWD105     7.14   264.00     6.50     0.00     0.00     0.00     0.00
+      SWD105       SWD106    29.55     0.00    90.00     0.00     0.00     0.00     0.00  #|L#  High Rift
+      SWD105       SWD107    21.69     0.00    90.00     0.00     0.00     0.00     0.00  #|L#
+      SWD107       SWD108    12.21   287.00    21.50     0.00     0.00     0.00     0.00  Ascending Climb
+      SWD108       SWD109     4.46   297.50    18.50     0.00     0.00     0.00     0.00
+      SWD109       SWD110     9.84     0.00    90.00     0.00     0.00     0.00     0.00  #|L#
+      SWD109       SWD111     7.53    10.00   -49.50     0.00     0.00     0.00     0.00
+      SWD111       SWD112     4.56    98.50   -29.00     0.00     0.00     0.00     0.00
+      SWD112       SWD113     5.24    14.00   -10.00     0.00     0.00     0.00     0.00
+      SWD113       SWD114    11.73     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#
+
+

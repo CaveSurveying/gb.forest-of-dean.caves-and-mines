@@ -1,0 +1,23 @@
+Hole in the Hedge
+SURVEY NAME: HH1
+SURVEY DATE: 8 31 2003  COMMENT:Hole in the Hedge
+SURVEY TEAM: 
+PT.GJ
+DECLINATION:   -3.69  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+        SITH         HIH1    24.06     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#  Top edge of Stone work on surface
+        SITH         HIH2    48.39     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#  Platform No.1
+        HIH2         HIH3     4.59     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#  Platform No.2
+        HIH3         HIH4    13.12    87.00     0.00     0.00     0.00     0.00     0.00  55ft Level
+        HIH2         HIH5    16.17     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#  Top Of Parrot Ladder
+        HIH2         HIH6    40.35     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#  Base of No 1 Shaft
+        HIH6         HIH7    10.17    89.00   -34.00     0.00     0.00     0.00     0.00
+        HIH7         HIH8     7.78    82.50     0.00     0.00     0.00     0.00     0.00
+        HIH8         HIH9    16.24     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#  Floor Levl No.3 Shaft
+        HIH8        HIH10    12.96     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#
+       HIH10        HIH11     1.38   258.00     4.00     0.00     0.00     0.00     0.00  On left wall at base of No.3 Shaft
+       HIH11        HIH12    11.81   278.00    -7.00     0.00     0.00     0.00     0.00  #|L#  On left wall above New Horizontal Hole
+
+

@@ -1,0 +1,19 @@
+Westington Hill Stone Mine
+SURVEY NAME: Westington2
+SURVEY DATE: 6 17 2002  COMMENT:Loop 1
+SURVEY TEAM: 
+Pete Turier.Jonathan Maisey
+DECLINATION:    0.00  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         W11         W11A    15.03    47.00   -20.00     0.00     0.00     0.00     0.00
+        W11A         W11B    13.78   113.00     0.00     0.00     0.00     0.00     0.00
+        W11B         W11C    20.90    95.00     3.00     0.00     0.00     0.00     0.00
+        W11C           W7    20.18   172.00   -10.00     0.00     0.00     0.00     0.00
+         W13          W14    19.69   308.00    25.00     0.00     0.00     0.00     0.00
+         W14          W15    47.90    74.00    20.50     0.00     0.00     0.00     0.00
+         W15          W16    18.54   188.00    42.00     0.00     0.00     0.00     0.00
+         W16          W11     2.30   187.50     0.00     0.00     0.00     0.00     0.00
+
+

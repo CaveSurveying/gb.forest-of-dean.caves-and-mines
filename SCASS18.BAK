@@ -1,0 +1,16 @@
+Slaughter Catchment Survey
+SURVEY NAME: SCASS18
+SURVEY DATE: 8 8 2001  COMMENT:Big Sink Valley Dig Surface
+SURVEY TEAM: 
+PT.ST.GJ
+DECLINATION:   -4.00  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+       BSV45        BSV48    37.86   208.00     2.00     0.00     0.00     0.00     0.00  Post on Forestry Path
+       BSV48        BSV49    67.75   130.00     4.00     0.00     0.00     0.00     0.00
+       BSV49        BSV50    98.43   128.00    11.25     0.00     0.00     0.00     0.00
+       BSV50        BSV51    98.43   115.00    14.50     0.00     0.00     0.00     0.00
+       BSV51    BSVDigEnt    79.72   206.00    22.75     0.00     0.00     0.00     0.00  Small Overhang just above Entrance.
+
+

@@ -1,0 +1,26 @@
+Slaughter Catchment Survey
+SURVEY NAME: SCASS5
+SURVEY DATE: 12 18 1994  COMMENT:English B BM to Bicknor St BM
+SURVEY TEAM: 
+PT,TM,DP,TG,NN.
+DECLINATION:   -5.14  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+        BSBM         1/RS     2.30     0.00    90.00     0.00     0.00     0.00     0.00  #|L#  Bicknor Street Bench Mark
+        1/RS         2/RS   597.11    24.00     1.00     0.00     0.00     0.00     0.00
+        2/RS         3/RS   219.82   355.00     1.00     0.00     0.00     0.00     0.00
+        3/RS         4/RS   426.51     4.75     2.00     0.00     0.00     0.00     0.00
+        4/RS         5/RS   364.17   358.00    -1.50     0.00     0.00     0.00     0.00
+        5/RS         6/RS   150.92   349.00    -2.00     0.00     0.00     0.00     0.00
+        6/RS         7/RS    32.81   217.00     0.00     0.00     0.00     0.00     0.00
+        6/RS         8/RS   144.36   347.00    -1.50     0.00     0.00     0.00     0.00
+        8/RS         9/RS   396.98   347.50    -2.00     0.00     0.00     0.00     0.00
+        9/RS        10/RS   321.52   334.00    -4.50     0.00     0.00     0.00     0.00
+       10/RS        11/RS   469.16     7.00    -3.00     0.00     0.00     0.00     0.00
+       11/RS        12/RS   452.76     7.00    -1.50     0.00     0.00     0.00     0.00
+       12/RS        13/RS   918.63     2.50     0.00     0.00     0.00     0.00     0.00
+       13/RS        14/RS   203.41    18.25    -1.00     0.00     0.00     0.00     0.00
+       14/RS        EBBM0    24.54   107.00    -9.00     0.00     0.00     0.00     0.00  English Bicknor Bench Mark
+
+
