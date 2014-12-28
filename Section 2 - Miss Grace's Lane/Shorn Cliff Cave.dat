@@ -1,0 +1,15 @@
+Forest Cave & Surface Survey
+SURVEY NAME: Shorn
+SURVEY DATE: 3 20 1994  COMMENT:SCU1
+SURVEY TEAM: 
+A.Venning.S.Flack.M.Larkin.G.Hatchett
+DECLINATION:   -5.14  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+   SCliffEnt      SCliff1    14.76    85.00     0.00     0.00     0.00     0.00     0.00  Shorn Cliff Cave Entrance
+     SCliff1      SCliff2    15.09    80.00     0.00     0.00     0.00     0.00     0.00
+     SCliff2      SCliff3    16.40    85.00     0.00     0.00     0.00     0.00     0.00
+     SCliff3      SCliff4    32.81   100.00     0.00     0.00     0.00     0.00     0.00
+
+

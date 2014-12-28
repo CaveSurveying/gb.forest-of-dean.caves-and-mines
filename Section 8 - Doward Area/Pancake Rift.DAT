@@ -1,0 +1,23 @@
+Pancake Rift
+SURVEY NAME: PanRift
+SURVEY DATE: 8 19 2004  COMMENT:Rift Mine
+SURVEY TEAM: 
+Paul Taylor
+DECLINATION:   -3.53  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+        PM10         PMR1    26.74   203.00    -6.00     0.00     0.00     0.00     0.00  PM10 Survey Station from Doward Survey
+        PMR1         PMR2    22.64   160.50   -24.00     0.00     0.00     0.00     0.00  Right Hand Route
+        PMR2         PMR3    18.28   205.00    -5.00     0.00     0.00     0.00     0.00
+        PMR3         PMR4    20.83   165.00   -24.50     0.00     0.00     0.00     0.00
+        PMR4         PMR5    22.83   215.00   -15.00     0.00     0.00     0.00     0.00
+        PMR4         PMR6    12.95   107.00   -20.00     0.00     0.00     0.00     0.00
+        PMR6         PMR7    17.26   160.00   -20.00     0.00     0.00     0.00     0.00
+        PMR6         PMR8    15.62    15.00     0.00     0.00     0.00     0.00     0.00
+        PMR4         PMR9    36.76    14.00    23.00     0.00     0.00     0.00     0.00
+        PMR9        PMR10    18.33    22.50    14.00     0.00     0.00     0.00     0.00  Left Hand Route
+       PMR10        PMR11    26.59     0.00     6.50     0.00     0.00     0.00     0.00
+       PMR11          PM9     9.20   120.00     2.00     0.00     0.00     0.00     0.00  PM9 Survey Station from Doward Survey
+
+

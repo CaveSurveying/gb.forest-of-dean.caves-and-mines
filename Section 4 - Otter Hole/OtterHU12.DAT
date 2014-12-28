@@ -1,0 +1,17 @@
+Otter Hole
+SURVEY NAME: OtterHU12
+SURVEY DATE: 11 11 1978  COMMENT:Dig Passage Tunnel Junction
+SURVEY TEAM: 
+DU +
+DECLINATION:    0.00  FORMAT: DMMDUDRLLADN  CORRECTIONS:  8.00 -0.50 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+       US130         DPJ1     9.84     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#
+        DPJ1         DPJ2    14.76   109.00   -22.00     0.00     0.00     0.00     0.00  #|L#
+        DPJ2         DPJ3     9.84   160.00   -14.00     0.00     0.00     0.00     0.00  #|L#
+        DPJ3         DPJ4    35.10   175.00   -19.00     0.00     0.00     0.00     0.00  #|L#
+        DPJ4         DPJ5    17.06   145.00    -8.50     0.00     0.00     0.00     0.00  #|L#
+        DPJ5         DPJ6    23.29   133.00    -2.50     0.00     0.00     0.00     0.00  #|L#
+
+
