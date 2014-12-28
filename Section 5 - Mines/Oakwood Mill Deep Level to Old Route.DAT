@@ -1,0 +1,30 @@
+Oakwood Mill Deep Iron Mine
+SURVEY NAME: Bream 4
+SURVEY DATE: 9 5 2005  COMMENT:Main Level 
+SURVEY TEAM: 
+John Hine.Seb Hall.Paul Taylor
+DECLINATION:    0.00  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         U85           L4    65.79   313.00    -2.00     0.00     0.00     0.00     0.00  On Main Level base of incline
+          L4           L5    24.40   316.00    -0.50     0.00     0.00     0.00     0.00
+          L5           L6    71.53   282.00     0.50     0.00     0.00     0.00     0.00  L6 Tip on CPG Plan Bottom Old Way
+          L6           L7    25.70   193.00    28.00     0.00     0.00     0.00     0.00
+          L7           L8    19.23   242.00    25.00     0.00     0.00     0.00     0.00
+          L8           L9    27.01   197.50    11.50     0.00     0.00     0.00     0.00  Left Turn Junction
+          L9          L10    25.16   124.00    17.00     0.00     0.00     0.00     0.00
+         L10          L11    66.14   179.00    13.00     0.00     0.00     0.00     0.00
+         L11          L12    10.31   172.50    19.00     0.00     0.00     0.00     0.00  Blocked end of Canyon
+          L9          L13    48.72   209.50    13.00     0.00     0.00     0.00     0.00
+         L13          L14     3.17     0.00    90.00     0.00     0.00     0.00     0.00  #|L#
+         L14          L15    30.23   217.50    20.00     0.00     0.00     0.00     0.00
+         L15          L16     5.44     0.00    90.00     0.00     0.00     0.00     0.00  #|L#
+         L16          L17    28.08   213.00    20.00     0.00     0.00     0.00     0.00
+         L17          L18    29.64   228.00    33.50     0.00     0.00     0.00     0.00
+         L18          L19    16.36   204.00    27.50     0.00     0.00     0.00     0.00
+         L19          L20     5.27     0.00    90.00     0.00     0.00     0.00     0.00  #|L#
+         L20          L21    44.20   217.00    21.00     0.00     0.00     0.00     0.00  Top of Tip Old route in
+         L21          L22    52.68   268.00    12.00     0.00     0.00     0.00     0.00  Near Cave Pearls
+
+

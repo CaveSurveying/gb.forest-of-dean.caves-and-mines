@@ -1,0 +1,40 @@
+Forest Cave & Surface Survey
+SURVEY NAME: Surface3
+SURVEY DATE: 3 5 2005  COMMENT:Radio Location Points
+SURVEY TEAM: 
+Rose Taylor, Paul Taylor
+DECLINATION:    0.00  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+       MGLBM         RLS1    43.12   106.00     1.50     0.00     0.00     0.00     0.00  Bench Mark MGL Track to Devils Pulpit
+        RLS1         RLS2    76.06    25.75     1.75     0.00     0.00     0.00     0.00
+        RLS2         RLS3    49.91    99.50    -3.00     0.00     0.00     0.00     0.00
+        RLS3       Loc1BT     4.38     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#  Radio Location Point 1. Breakthrough Chamber
+        RLS2         RLS5    84.79    41.50     3.50     0.00     0.00     0.00     0.00
+        RLS5         RLS6    91.58     6.50     2.50     0.00     0.00     0.00     0.00
+        RLS6         RLS7    15.60    37.50     1.50     0.00     0.00     0.00     0.00
+        RLS7       Loc2NH     4.68     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#  Radio Location Point 2. Nurden Hall
+        RLS7         RLS9    84.01   354.00     3.25     0.00     0.00     0.00     0.00
+        RLS9        RLS10   110.82   329.50     3.50     0.00     0.00     0.00     0.00
+       RLS10        RLS11    52.80   321.50     3.25     0.00     0.00     0.00     0.00
+       RLS11        RLS12    50.90   282.00     5.00     0.00     0.00     0.00     0.00
+       RLS12        RLS13    70.10   299.00     5.00     0.00     0.00     0.00     0.00
+       RLS13       Loc36W     4.46     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#  Radio Location Point 3. Six Ways Junction
+       RLS12        RLS15   119.04   352.50     2.00     0.00     0.00     0.00     0.00
+       RLS15        RLS16   113.33   351.00     3.75     0.00     0.00     0.00     0.00
+       RLS16        RLS17   171.33   350.50     3.25     0.00     0.00     0.00     0.00
+       RLS17        RLS18    25.44   299.25     2.75     0.00     0.00     0.00     0.00
+       RLS18        RLS19    80.00   229.50    -1.75     0.00     0.00     0.00     0.00
+       RLS19        RLS20   108.35   288.25     1.50     0.00     0.00     0.00     0.00
+       RLS20        RLS21    84.38   292.00     0.50     0.00     0.00     0.00     0.00
+       RLS21        RLS22    79.56   317.00     0.00     0.00     0.00     0.00     0.00
+       RLS22        RLS23   106.70   319.50    -3.00     0.00     0.00     0.00     0.00
+       RLS23        RLS24     4.46     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#  Depression In Field
+       RLS22        RLS25   134.17   255.00     1.00     0.00     0.00     0.00     0.00
+       RLS25       Loc4PJ     4.46     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#  Radio Location Point 4. Plummit Junction
+       RLS25        RLS27    78.94   269.50     1.25     0.00     0.00     0.00     0.00
+       RLS27        RLS28    87.77   265.50     0.50     0.00     0.00     0.00     0.00
+       RLS28        RLS29     4.46     0.00   -90.00     0.00     0.00     0.00     0.00  #|L#  Base of Support Cable for Overhead Electric Pole
+
+

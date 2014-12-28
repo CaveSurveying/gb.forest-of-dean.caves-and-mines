@@ -1,0 +1,26 @@
+King Arthurs Cave
+SURVEY NAME: King A
+SURVEY DATE: 10 3 2004  COMMENT:King A 1
+SURVEY TEAM: 
+Paul Taylor
+DECLINATION:    0.00  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+        KAC1          KA1    16.61   219.50     0.00     0.00     0.00     0.00     0.00  Rock Pillar between Entrance No.1 & No.2
+         KA1          KA2    20.43    53.00     0.00     0.00     0.00     0.00     0.00  Rock Ledge Entrance No.1 RHS
+         KA1          KA3    17.03    90.00    -1.00     0.00     0.00     0.00     0.00
+         KA1          KA4    27.80    67.00     2.00     0.00     0.00     0.00     0.00
+         KA4          KA5    10.43    81.00    10.00     0.00     0.00     0.00     0.00  Entrance to Left Hand Chamber
+         KA5          KA6    14.83   141.00   -13.00     0.00     0.00     0.00     0.00
+         KA5          KA7    11.12    59.00   -10.00     0.00     0.00     0.00     0.00
+         KA3          KA8     9.06   203.00    -7.50     0.00     0.00     0.00     0.00
+         KA8          KA9     8.35    81.50     9.00     0.00     0.00     0.00     0.00
+         KA8         KA10    18.74   121.50    -4.50     0.00     0.00     0.00     0.00
+         KA8         KA11    28.72   138.00     3.50     0.00     0.00     0.00     0.00
+         KA8         KA12    45.21   102.00     3.50     0.00     0.00     0.00     0.00  End of Left Hand Rift passage
+        KA10         KA13    13.53   224.00     0.00     0.00     0.00     0.00     0.00  Right Hand Chamber
+        KA11         KA14    16.46   230.00     5.00     0.00     0.00     0.00     0.00  End Chamber
+         KA4         KA16    15.76   321.50   -10.50     0.00     0.00     0.00     0.00  Entrance No.2
+
+
