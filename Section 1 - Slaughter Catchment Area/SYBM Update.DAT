@@ -1,0 +1,19 @@
+Coldwell - Symonds Yat Bench Mark
+SURVEY NAME: SYBMUpdate
+SURVEY DATE: 2 28 2007  COMMENT:SYBM Update
+SURVEY TEAM: 
+Paul Taylor
+DECLINATION:   -4.00  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         1SY         SYU1   116.30   156.00    -2.50     0.00     0.00     0.00     0.00  Approx End of Coldwell Survey. Old Building replaced
+        SYU1         SYU2    82.21   178.00    -3.00     0.00     0.00     0.00     0.00
+        SYU2         SYU3    93.57   193.00    -2.50     0.00     0.00     0.00     0.00
+        SYU3         SYU4   156.61   200.50     3.00     0.00     0.00     0.00     0.00
+        SYU4         SYU5   118.97   191.00     5.00     0.00     0.00     0.00     0.00
+        SYU5         SYU6    94.57   189.50     5.75     0.00     0.00     0.00     0.00
+        SYU6         SYU7    53.02   190.50    15.00     0.00     0.00     0.00     0.00
+        SYU7         SYBM    21.81   275.50    11.25     0.00     0.00     0.00     0.00  Symonds Yat Bench Mark
+
+

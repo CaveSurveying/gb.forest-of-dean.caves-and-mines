@@ -1,0 +1,33 @@
+Slaughter Catchment Area
+SURVEY NAME: SFace1&2
+SURVEY DATE: 12 29 2003  COMMENT:South Face Symonds Yat 
+SURVEY TEAM: 
+PT.GJ
+DECLINATION:    0.00  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
+
+        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
+
+         SF8        SFC11    15.77   230.00    -1.50     0.00     0.00     0.00     0.00  Entrance to South Face Cave  1
+         SF8       SFC1/2    21.96   173.00     1.50     0.00     0.00     0.00     0.00
+      SFC1/2       SFC1/3     8.08   284.75    -8.50     0.00     0.00     0.00     0.00
+      SFC1/2       SFC1/4    11.14   221.50   -10.00     0.00     0.00     0.00     0.00
+      SFC1/4       SFC1/5    14.03   205.00     4.00     0.00     0.00     0.00     0.00
+      SFC1/5      SFC1/13     6.56   292.00     0.00     0.00     0.00     0.00     0.00  #| #  Small side chamber
+      SFC1/4       SFC1/6     7.49   168.50   -12.50     0.00     0.00     0.00     0.00
+      SFC1/6       SFC1/7    14.07   149.00   -12.50     0.00     0.00     0.00     0.00
+      SFC1/7       SFC1/8     7.87   144.50     3.75     0.00     0.00     0.00     0.00
+      SFC1/8       SFC1/9    13.80   143.00     6.00     0.00     0.00     0.00     0.00
+      SFC1/9      SFC1/10    19.94   198.50   -14.00     0.00     0.00     0.00     0.00
+     SFC1/10      SFC1/11    10.04   116.50   -15.75     0.00     0.00     0.00     0.00
+     SFC1/11      SFC1/12    11.66   234.00    -4.50     0.00     0.00     0.00     0.00
+     SFC1/12      SFC1/14     6.56   180.00     0.00     0.00     0.00     0.00     0.00  Low Narrow Crawl Rock filled
+         SF9         SF9A    19.15   149.50     0.00     0.00     0.00     0.00     0.00  Large Alcove in South Face Cliff
+        SF11       SFC2/1    26.75   176.50    10.00     0.00     0.00     0.00     0.00  Entrance to South Face Cave 2
+      SFC2/1       SFC2/2    10.46   153.00   -12.50     0.00     0.00     0.00     0.00
+      SFC2/2       SFC2/3     6.48   213.00   -29.50     0.00     0.00     0.00     0.00
+      SFC2/3       SFC2/4    11.34   120.00   -18.50     0.00     0.00     0.00     0.00
+      SFC2/4       SFC2/5     7.02   174.50   -13.00     0.00     0.00     0.00     0.00
+      SFC2/5       SFC2/6    12.73   164.00   -11.50     0.00     0.00     0.00     0.00
+      SFC2/6       SFC2/7    16.40   181.50    -9.00     0.00     0.00     0.00     0.00  Narrow Low Mud Filled Tube (Damp & Fresh)
+
+
