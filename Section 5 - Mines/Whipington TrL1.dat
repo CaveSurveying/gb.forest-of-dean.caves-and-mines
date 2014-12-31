@@ -1,16 +1,0 @@
-WBVTlevel
-SURVEY NAME: TrailLevel1
-SURVEY DATE: 2 13 2002  COMMENT:Iron Stone Trail Level
-SURVEY TEAM: 
-Paul T. Tony M.
-DECLINATION:   -3.84  FORMAT: DMMDUDRLLADN  CORRECTIONS:  0.00 0.00 0.00
-
-        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
-
-      WBTL10       WBTL11    12.14   222.00     2.00     0.00     0.00     0.00     0.00  Trial Level Entrance
-      WBTL11       WBTL12   107.61   243.50    -0.25     0.00     0.00     0.00     0.00
-      WBTL12       WBTL13    21.95   234.50    -6.00     0.00     0.00     0.00     0.00
-      WBTL13       WBTL14   103.67   242.50     1.00     0.00     0.00     0.00     0.00
-      WBTL14       WBTL15   107.45   238.50    -1.00     0.00     0.00     0.00     0.00
-
-
