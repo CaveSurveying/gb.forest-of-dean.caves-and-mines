@@ -1,14 +1,0 @@
-Pancake Level
-SURVEY NAME: CM1a
-SURVEY DATE: 6 12 1999  COMMENT:Crystallised Passage
-SURVEY TEAM: 
-D. Steer, S. Steer
-DECLINATION:   -4.32  FORMAT: DMMDLRUDLADN  CORRECTIONS:  0.00 0.00 0.00
-
-        FROM           TO   LENGTH  BEARING      INC     LEFT       UP     DOWN    RIGHT   FLAGS  COMMENTS
-
-        2CM1         2CM2     9.88   157.00    -0.50     1.02     0.00     1.12     2.00
-        2CM2         1CM8    11.91   158.00    -0.50     1.71     0.39     1.12     0.00
-        1CM8         1CM8     0.00     0.00     0.00     2.40     0.00     2.23     0.82
-
-
