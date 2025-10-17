@@ -1,4 +1,3 @@
-Missed CH, Red Ent & Red Ent2 are raw data (i.e. non modified from acquisition stage)
+Any files RedOld* contain data from the '90s that has not been resurveyed. Everything else is new data.
 
-Red Master is the combination of all original Redhouse data. The 3 files above overwrite most of this data.
-A new commit will be made soon with the fixed data - but until this file is removed, treat it as unmodified (and therefore, broken)
+All modifications *should* have been made to make all the data fit together. There are definitely still some exceptions to this where duplicate data exists and will be tidied up in future.
