@@ -1,0 +1,51 @@
+Joel's Redhouse Data Modifications
+
+Missed Ch.top
+	Added Row: 7.50 -> 2.32 0.0 0.0 0.0
+	Duplicate Data 7.8 through 7.12 (duplicated by 112.0 through 112.4 - this has the splays)
+
+Red Ent2.top
+	Removed Data 1.1 through 1.7
+	Added Row: 1.6 -> 1.7 0.0 0.0 0.0 (to avoid station renumbering - this was caused by PocketTopo using 1.0 at start, and Topodroid using 1.1)
+
+Red1.top
+	Added Row: 7.8 -> 100.0 0.0 0.0 0.0
+
+Red3.top
+	Added Row: 7.12 -> 112.4 0.0 0.0 0.0 
+
+Red2.top
+	Renamed Redhouse2.top to Red2.top
+	All occurrences of "1.0" renamed to "112.33"
+	Removed series 110.X as it is replaced with 65.X (Red9)
+	Added Row: 112.33 -> 111.0 0.0 0.0 0.0
+
+Red4.top
+	Removed any occurrence of "1.0"
+	Made redundant by Red9 - Archived File
+
+Red5.top
+	Changed any occurrence of "115.11" to "65.17"
+	Changed any occurrence of "115.0" to "61.10"
+
+Red7.top
+	Made redundant by Red9 - Archived File
+
+Red9.top
+	Contains series 65.X which replaces 110.X (Red2)
+		65.17 = 115.11
+	Contains series 61.X which replaces 115.0-115.11 (as well as 33.X)
+
+Red10.top
+	Removed surplus row: 1.0 - 0.0 0.0 0.0 (and shifted drawing back as a result)
+
+Created the following files and populated with old (i.e. 199X) data for the un-resurveyed areas - all old data was renumbered to their equivalent 500 series (i.e. 16.19 is now 516.19)
+	RedOld229_1.top
+		Added Row: 1.1 -> 501.12 0.0 0.0 0.0
+	RedOld229_2.top
+		Added Row: 501.41 -> 505.47 1.370 27.2 -24.8 (Copied values from Red Master)
+		*Loop 505.66 -> 2.11 could be closed (but it's a big error)*
+	RedOldFirstInlet.top (further than Mark resurveyed)
+		Added Row: 8.4 -> 504.8 0.0 0.0 0.0
+	RedOldNEInlet.top (Past Donna's delight)
+		Added Row: 104.18 -> 516.19 0.0 0.0 0.0
