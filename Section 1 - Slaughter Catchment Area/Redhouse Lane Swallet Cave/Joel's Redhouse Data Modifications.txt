@@ -39,6 +39,14 @@ Red9.top
 Red10.top
 	Removed surplus row: 1.0 - 0.0 0.0 0.0 (and shifted drawing back as a result)
 
+Red14.top
+	Manually copied series 217-221 from an old "forked" version and copied sketches across best as possible.
+	"Forked" copy named "Red14c" is added to "old data" folder for posterity
+
+Red16b.top
+	Split out Crow-End survey into this separate file as it was added to an old version of Red16.
+	Red16 is the most up to date version including Mudnificent Desolation additions and Wild West Pitch.
+
 Created the following files and populated with old (i.e. 199X) data for the un-resurveyed areas - all old data was renumbered to their equivalent 500 series (i.e. 16.19 is now 516.19)
 	RedOld229_1.top
 		Added Row: 1.1 -> 501.12 0.0 0.0 0.0
