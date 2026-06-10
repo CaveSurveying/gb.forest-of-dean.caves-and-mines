@@ -34,6 +34,7 @@ Red22.top		-	AC & Macaroni Digs - done on BRIC/Notepad
 Red22a.top		-	Low Five Dig - done on BRIC/Notepad
 Red23.top		-	Lhasa Rifts 2 (South)
 Red24.top		-	Side Passages past Consolation Climb
+Red25.top		-	Camp Aven
 RedOld229_1.top		-	Start of 229
 RedOld229_2.top		-	End of 229
 RedOldFirstInlet.top	-	First Inlet to Duck/Sump
