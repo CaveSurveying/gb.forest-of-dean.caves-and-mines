@@ -1,0 +1,7 @@
+; Symonds Yat and the Slaughter catchment together, for the area page: the catchment's caves
+; (slaughter.svx: Slaughter Stream, Big Sink, Symonds Yat Swallet, the South Face and C caves
+; above the Wye, and the rest) and Redhouse Lane Swallet's PocketTopo resurvey (redhouse.svx).
+*begin redhouse
+*include redhouse.svx
+*end redhouse
+*include slaughter.svx

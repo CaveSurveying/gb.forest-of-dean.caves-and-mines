@@ -1,0 +1,78 @@
+# Build the 3D views from the survey data here: tools/build_inputs.sh makes what cave-viewer
+# reads (the Slaughter catchment's Compass project, Redhouse Lane's PocketTopo files, Otter Hole),
+# then cave-viewer builds the site from web/caves.json into site/. The LiDAR is already in
+# web/lidar/. Therion (Redhouse's walls) runs from a container, as the Swildons Hole and Draenen
+# surveys' builds do; Chrome (on the runner) takes each cave's preview.
+#
+# Runs on every push to main (the daily sync's too), on pull requests, or by hand. The site is
+# always uploaded as an artifact (site, on the run's page); it's published to GitHub Pages only
+# when the repository variable PAGES is "true" (Settings > Secrets and variables > Actions >
+# Variables), with Pages' source set to GitHub Actions.
+name: Build the 3D views
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || 'build' }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Survex and poppler
+        run: sudo apt-get update -q && sudo apt-get install -y -q survex poppler-utils
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: cave-viewer
+        run: |
+          python -m venv "$RUNNER_TEMP/cave-viewer"
+          "$RUNNER_TEMP/cave-viewer/bin/pip" install -q -r requirements.txt
+
+      - name: The inputs
+        run: |
+          export PYTHON="$RUNNER_TEMP/cave-viewer/bin/python"
+          export THERION="docker run --rm -v ${{ github.workspace }}:/project -w /project/web -u $(id -u):$(id -g) ghcr.io/paperclipmonkey/therion:6.4.0"
+          tools/build_inputs.sh
+
+      - name: The site
+        run: |
+          export CHROMIUM="$(command -v google-chrome || command -v chromium)"
+          cd web && "$RUNNER_TEMP/cave-viewer/bin/python" -m caveviewer build caves.json --out ../site --no-fetch
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: site
+          if-no-files-found: error
+
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main' && vars.PAGES == 'true'
+        with:
+          path: site
+
+  pages:
+    if: github.ref == 'refs/heads/main' && vars.PAGES == 'true'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

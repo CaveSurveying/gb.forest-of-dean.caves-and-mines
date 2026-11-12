@@ -1,0 +1,3 @@
+# Redhouse Lane Swallet: walls from the splays (scripts/build-inputs.sh runs this)
+source redhouse-top.th
+export model -fmt loch -wall-source splays -o redhouse-walls.lox

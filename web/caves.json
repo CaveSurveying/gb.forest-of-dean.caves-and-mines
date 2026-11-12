@@ -1,0 +1,163 @@
+{
+  "work": "build",
+  "site": {
+    "title": "The Forest of Dean and the lower Wye in 3D",
+    "lede": "From the Cave Registry's ForestOfDean data (CC BY-NC-SA 4.0): the Slaughter catchment by Symonds Yat, with Slaughter Stream Cave and Redhouse Lane Swallet, and Otter Hole.",
+    "footer": "{credits}."
+  },
+  "defaults": {
+    "grid": {
+      "offset": [
+        0,
+        0
+      ]
+    },
+    "terrain": {
+      "type": "ea",
+      "step": 2,
+      "margin": 250,
+      "align": 50,
+      "cache": "lidar"
+    },
+    "drawn": {
+      "type": "none"
+    },
+    "data": {
+      "url": "http://cave-registry.org.uk/svn/ForestOfDean/",
+      "label": "the cave registry's ForestOfDean data"
+    },
+    "licence": "CC BY-NC-SA 4.0",
+    "credit": "the cave registry's Forest of Dean survey data (CC BY-NC-SA 4.0)"
+  },
+  "caves": [
+    {
+      "id": "symondsyat",
+      "name": "Symonds Yat and the Slaughter",
+      "short_name": "Symonds Yat",
+      "area": "English Bicknor and Symonds Yat, lower Wye",
+      "page": "symondsyat",
+      "path": "symondsyat/3d",
+      "lede": "Every cave in the Royal Forest of Dean Caving Club's survey of the Slaughter catchment, joined by their surface surveys, with Redhouse Lane's resurvey: Slaughter Stream and Redhouse Lane, and the caves above the Wye at Symonds Yat.",
+      "credit": "the Royal Forest of Dean Caving Club's Slaughter catchment survey and the Redhouse Lane resurvey (cave registry ForestOfDean, CC BY-NC-SA 4.0)",
+      "survey": {
+        "type": "survex",
+        "file": "symondsyat.3d"
+      },
+      "entrances": {
+        "redhouse.RedEnt.1_0": "Redhouse Lane Swallet",
+        "slaughter.20WSE": "Slaughter Stream Cave (Wet Sink)",
+        "slaughter.BIGSINK": "Big Sink Cave",
+        "slaughter.1SYAT": "Symonds Yat Swallet",
+        "slaughter.SF8": "South Face Caves",
+        "slaughter.C1ENT": "C1",
+        "slaughter.C3ENT": "C3",
+        "slaughter.C7ENT": "C7",
+        "slaughter.C8ENT": "C8",
+        "slaughter.C10ENT": "C10",
+        "slaughter.C11ENT": "C11",
+        "slaughter.3J0": "3J's Grotto",
+        "slaughter.D13": "The Dropper",
+        "slaughter.88CWS": "Coldwell Swallet",
+        "slaughter.04CJ": "Cross Joints",
+        "slaughter.CBC1": "Clinker Bottom",
+        "slaughter.SITH": "Hole in the Hedge",
+        "slaughter.HWS": "Hoarthorns Wood Swallet",
+        "slaughter.KPH": "Kiln Piece Hole",
+        "slaughter.SS": "Seymour Swallet",
+        "slaughter.KH": "Kiln Hole",
+        "slaughter.OSW": "Old Stone Well",
+        "slaughter.61SoPot": "Soper's Pot"
+      },
+      "walls": {
+        "lox": "symondsyat-walls.lox"
+      },
+      "about": "notes/symondsyat.md"
+    },
+    {
+      "id": "redhouse",
+      "name": "Redhouse Lane Swallet",
+      "area": "English Bicknor, Slaughter catchment",
+      "credit": "the Redhouse Lane Swallet resurvey (cave registry ForestOfDean, CC BY-NC-SA 4.0)",
+      "survey": {
+        "type": "survex",
+        "file": "redhouse.3d"
+      },
+      "entrances": {
+        "RedEnt.1_0": "Redhouse Lane entrance"
+      },
+      "surveys": {
+        "MissedCh": "Farr Ducks, Marden Streamway and Missed Chamber",
+        "RedEnt": "Entrance Shafts",
+        "RedEnt2": "Shafts to First Junction",
+        "Red1": "Bowen Chamber and the Fossil Series",
+        "Red2": "Final Old Streamway Rift",
+        "Red3": "Second Junction to Westway Dig",
+        "Red5": "Breakthrough to Tiff's Treat",
+        "Red6": "New Streamway to Not Farr Sump",
+        "Red8": "Tiff's Treat to Mindless Optimism, Cryogenic Causeway",
+        "Red9": "NIRA and the Dig",
+        "Red10": "Crack in Black",
+        "Red11": "Pissimism",
+        "Red12": "Snowflake and Marble River",
+        "Red13": "Mines of Moria",
+        "Red14": "Frosty Freeway, March Madness and Chocolate River",
+        "Red15": "Streamway Pitch and Lower Streamway",
+        "Red16": "Calcite River, White Forest and Mudnificent Desolation",
+        "Red16b": "Crow End",
+        "Red17": "Lhasa Rifts (North)",
+        "Red18": "High North",
+        "Red19": "Paques Passage",
+        "Red20": "Into the Void",
+        "Red21": "Snowflake Passage Oxbow",
+        "Red22": "AC and Macaroni Digs",
+        "Red22a": "Low Five Dig",
+        "Red23": "Lhasa Rifts (South)",
+        "Red24": "Past Consolation Climb",
+        "Red25": "Camp Aven",
+        "RedOld2291": "229",
+        "RedOld2292": "229",
+        "RedOldFirstInlet": "First Inlet",
+        "RedOldNEInlet": "East Inlet"
+      },
+      "drawn": {
+        "type": "scan",
+        "image": "drawn/redhouse-fodccag.png",
+        "fit": "drawn/redhouse-fodccag.fit",
+        "credit": "A Survey of Redhouse Lane Swallet, &copy; 2026 Mark Tringham and co-authors (Gloucester Speleological Society, Royal Forest of Dean Caving Club; FoDCCAG), CC BY 4.0",
+        "page_credit": "Drawn survey: A Survey of Redhouse Lane Swallet (19 October 2026), &copy; Mark Tringham and co-authors, CC BY 4.0, fitted to the data"
+      },
+      "walls": {
+        "lox": "redhouse-walls.lox"
+      },
+      "page": "symondsyat/redhouse",
+      "path": "symondsyat/redhouse/3d"
+    },
+    {
+      "id": "wetsink",
+      "name": "Slaughter Stream Cave",
+      "short_name": "Slaughter Stream",
+      "area": "Wet Sink, Slaughter catchment",
+      "survey": {
+        "type": "survex",
+        "file": "wetsink.3d"
+      },
+      "walls": {
+        "lox": "wetsink-walls.lox"
+      },
+      "page": "symondsyat/wetsink",
+      "path": "symondsyat/wetsink/3d"
+    },
+    {
+      "id": "otterhole",
+      "name": "Otter Hole",
+      "area": "Chepstow",
+      "survey": {
+        "type": "survex",
+        "file": "otterhole.3d"
+      },
+      "terrain": {
+        "type": "wales"
+      }
+    }
+  ]
+}

@@ -40,6 +40,35 @@ client, but no checkout), commits each one, and doesn't push.
 | `Survey Data Notes/` | The original survey notes, scanned |
 | `FSM Survey Data Spreadsheet/` | The survey stations and bench marks, with their grid references |
 
+## The 3D views
+
+Built from the survey data here by [cave-viewer](https://github.com/CaveSurveying/cave-viewer),
+on every push ([`.github/workflows/build.yml`](.github/workflows/build.yml)): the site is
+on each run's page as an artifact (`site`), and goes to GitHub Pages once the repository
+variable `PAGES` is `true`.
+
+| | |
+|---|---|
+| **Symonds Yat and the Slaughter** | The whole Slaughter catchment together, 26.8 km: every cave in the club's Compass project, joined by its surface surveys, with Redhouse Lane's resurvey. Each entrance named. |
+| **Slaughter Stream Cave** | 12.5 km, its part of the catchment's build, with walls from its LRUD. |
+| **Redhouse Lane Swallet** | 11.2 km, its PocketTopo resurvey, with walls from its splays, its passages named, and the FoDCCAG survey (19 October 2026, © Mark Tringham and co-authors, CC BY 4.0) as its drawn plan. |
+| **Otter Hole** | 6.6 km, the 1976–78 survey. |
+
+What they're built from is in [`web/`](web/): cave-viewer's config (`caves.json`), the Survex
+wrappers that fix each survey on the grid, Redhouse's drawn plan and its fit, the notes and the
+LiDAR. To build them:
+
+```bash
+tools/build_inputs.sh                                          # survex, therion, poppler
+(cd web && python -m caveviewer build caves.json --out ../site --no-fetch)
+python3 -m http.server -d site                                 # then open http://localhost:8000
+```
+
+`tools/` has the converters: `compass2svx.py` (a whole Compass .DAT as one Survex file),
+`pockettopo.py` (PocketTopo `.top` files to Survex and Therion), `split3d.py` (one cave's part
+of an area's build), `compass.py` (walls from Compass LRUD), `loxclip.py` (walls, cut or
+merged) and `fitscan.py` (a printed survey fitted to a centreline).
+
 ## Notes for building from it
 
 What came up building the Slaughter catchment in 3D (in the trials, so far):
