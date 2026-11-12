@@ -1,2 +1,17 @@
 .DS_Store
 __pycache__/
+# made by tools/build_inputs.sh and the site build
+/web/*.3d
+/web/*.err
+/web/*.log
+/web/*.lox
+/web/slaughter-all.svx
+/web/slaughter-stations.json
+/web/wetsink-split.svx
+/web/wetsink-cave.DAT
+/web/redhouse-top.*
+/web/otterhole/
+/web/drawn/*.png
+/web/build/
+/site/
+/.venv/

@@ -1,0 +1,8 @@
+; Slaughter Stream Cave (Wet Sink): its part of the Slaughter catchment's build (slaughter.svx,
+; fixed on the Bicknor Street bench mark), split out by scripts/split3d.py into
+; wetsink-split.svx, so the cave's page and the area's agree.
+*begin wetsink
+*case preserve
+*include wetsink-split.svx
+*entrance 20WSE
+*end wetsink

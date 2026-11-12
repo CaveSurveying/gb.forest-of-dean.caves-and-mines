@@ -1,0 +1,17 @@
+; The Slaughter catchment by Symonds Yat: every cave in the Royal Forest of Dean Caving Club's
+; Compass project (Slaughter Catchment Area.DAT, made into slaughter-all.svx by
+; scripts/build-inputs.sh), joined by its surface surveys and fixed on the Bicknor Street bench
+; mark (SO 58026 13918, 165.7 m, the club's spreadsheet; the project's own UTM fixes are about
+; 200 m out). Slaughter Stream's surveys take no declination (see build-inputs.sh). Redhouse Lane
+; is its PocketTopo resurvey (redhouse.svx), not the old RED1-3.
+*begin slaughter
+*cs EPSG:27700
+*cs out EPSG:27700
+*case preserve
+*include slaughter-all.svx
+*fix BSBM 358026 213918 165.7
+; the Hollow Rock survey up the cliff ends on the Symonds Yat bench mark, as CL93 ("Symonds Yat
+; Bench Mark" in its notes), but under its own name: without this the C caves hang off the long
+; way round by the Symonds Yat track (SCASS14) and come out 50 to 80 m above the cliff
+*equate CL93 SYBM
+*end slaughter

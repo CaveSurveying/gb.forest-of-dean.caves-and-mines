@@ -28,7 +28,7 @@ AUTHORS = {
     'JoelFoyster': 'Joel Foyster',
 }
 # the git repository's own files, which the registry doesn't have: never touched by a sync
-OURS = {'.git', '.github', '.gitignore', 'README.md', 'caves.json', 'requirements.txt', 'tools', 'regions', 'docs'}
+OURS = {'.git', '.github', '.gitignore', 'README.md', 'requirements.txt', 'tools', 'web', 'docs'}
 
 
 def svn(*args, binary=False):

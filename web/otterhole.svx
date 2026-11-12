@@ -1,0 +1,23 @@
+; Otter Hole, Chepstow: the 1978 survey (D Underhill and others) in Compass, fixed on its
+; entrance at 51°39'45.9"N 2°41'11"W, 13 m (the club's spreadsheet), which is ST 52612 96220.
+*begin otterhole
+*cs EPSG:27700
+*cs out EPSG:27700
+*case preserve
+; otterhole/: the Compass files with their L flags taken off (scripts/build-inputs.sh), so
+; the legs they flag (out of the length) aren't read as duplicates the viewer leaves out
+*include "otterhole/OtterHU1.DAT"
+*include "otterhole/OtterHU2.DAT"
+*include "otterhole/OtterHU3.DAT"
+*include "otterhole/OtterHU4.DAT"
+*include "otterhole/OtterHU5.DAT"
+*include "otterhole/OtterHU6.DAT"
+*include "otterhole/OtterHU7.DAT"
+*include "otterhole/OtterHU8.DAT"
+*include "otterhole/OtterHU9.DAT"
+*include "otterhole/OtterHU10.DAT"
+*include "otterhole/OtterHU11.DAT"
+*include "otterhole/OtterHU12.DAT"
+*fix 405OHEntTP 352612 196220 13
+*entrance 405OHEntTP
+*end otterhole

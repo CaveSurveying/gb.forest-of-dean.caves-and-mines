@@ -1,0 +1,13 @@
+; Redhouse Lane Swallet: the current PocketTopo resurvey, made into redhouse-top.svx by
+; scripts/pockettopo.py (in scripts/build-inputs.sh). PocketTopo's data isn't georeferenced,
+; so the top of the entrance shaft (1.0) is fixed where the 1992 survey's shaft top (11RF)
+; comes out from the English Bicknor bench mark (SO 58004 15309, 151 m) through the
+; club's surface survey: SO 57391 15015, 125.3 m.
+
+*cs EPSG:27700
+*cs out EPSG:27700
+*case preserve
+*include redhouse-top.svx
+*fix RedEnt.1_0 357391 215015 125.3
+*entrance RedEnt.1_0
+
