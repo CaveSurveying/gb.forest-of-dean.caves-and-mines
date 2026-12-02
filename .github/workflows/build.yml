@@ -5,9 +5,8 @@
 # surveys' builds do; Chrome (on the runner) takes each cave's preview.
 #
 # Runs on every push to main (the daily sync's too), on pull requests, or by hand. The site is
-# always uploaded as an artifact (site, on the run's page); it's published to GitHub Pages only
-# when the repository variable PAGES is "true" (Settings > Secrets and variables > Actions >
-# Variables), with Pages' source set to GitHub Actions.
+# always uploaded as an artifact (site, on the run's page), and main's is published to GitHub
+# Pages (Pages' source: GitHub Actions, in Settings > Pages); a pull request's isn't.
 name: Build the 3D views
 on:
   push:
@@ -59,12 +58,12 @@ jobs:
           if-no-files-found: error
 
       - uses: actions/upload-pages-artifact@v3
-        if: github.ref == 'refs/heads/main' && vars.PAGES == 'true'
+        if: github.ref == 'refs/heads/main'
         with:
           path: site
 
   pages:
-    if: github.ref == 'refs/heads/main' && vars.PAGES == 'true'
+    if: github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
     permissions:

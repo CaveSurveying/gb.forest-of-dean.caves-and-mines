@@ -27,7 +27,9 @@
       "label": "the cave registry's ForestOfDean data"
     },
     "licence": "CC BY-NC-SA 4.0",
-    "credit": "the cave registry's Forest of Dean survey data (CC BY-NC-SA 4.0)"
+    "credit": "the cave registry's Forest of Dean survey data (CC BY-NC-SA 4.0)",
+    "notice": "The routes are worked out by computer from the survey&rsquo;s centreline: they show which passages join, not how to get through them, and know nothing of the pitches, squeezes, climbs, water or digs on the way. <b>Cave with people who know the way</b>: <a href=\"https://newtocaving.com/\">New to Caving</a> will help you find a club. And <b>always leave a callout</b>: tell someone on the surface where you&rsquo;re going and when you&rsquo;ll be out, and if you&rsquo;re not back, to call 999, ask for the police, then cave rescue.",
+    "notice_short": "&#9888; Not a guide for a trip. Cave with a club, and leave a callout."
   },
   "caves": [
     {
