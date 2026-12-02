@@ -43,9 +43,9 @@ client, but no checkout), commits each one, and doesn't push.
 ## The 3D views
 
 Built from the survey data here by [cave-viewer](https://github.com/CaveSurveying/cave-viewer),
-on every push ([`.github/workflows/build.yml`](.github/workflows/build.yml)): the site is
-on each run's page as an artifact (`site`), and goes to GitHub Pages once the repository
-variable `PAGES` is `true`.
+on every push ([`.github/workflows/build.yml`](.github/workflows/build.yml)), and main's
+published on GitHub Pages: **<https://cavesurveying.github.io/gb.forest-of-dean.caves-and-mines/>**.
+Each run's site is also on its page as an artifact (`site`).
 
 | | |
 |---|---|
