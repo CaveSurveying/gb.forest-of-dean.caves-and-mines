@@ -1,3 +1,3 @@
 # cave-viewer builds the 3D views from web/caves.json (.github/workflows/build.yml).
-# Pinned to a release (v0.9.0: the merge commit, until the tag is pushed).
-cave-viewer @ git+https://github.com/CaveSurveying/cave-viewer@8fe4fe4bb6d92982fde5d18981e2e256b56e42ac
+# Pinned to a release (v0.9.1: the merge commit, until the tag is pushed).
+cave-viewer @ git+https://github.com/CaveSurveying/cave-viewer@bd66f938e758355ea817e4d39271d83e2a231397
