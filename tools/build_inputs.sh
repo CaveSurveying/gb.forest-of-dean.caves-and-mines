@@ -53,9 +53,11 @@ done
 cave otterhole
 
 # Redhouse's drawn plan: the FoDCCAG survey (19 October 2026, CC BY 4.0, web/drawn/), at 1:500
-# and true north, fitted to the data in web/drawn/redhouse-fodccag.fit (tools/fitscan.py)
+# and true north, fitted to the data in web/drawn/redhouse-fodccag.fit (tools/fitscan.py, on the
+# survey at 60 dpi). Drawn out at 200 dpi (0.06 m a pixel) so its smallest writing reads close
+# up: cave-viewer scales the fit to it.
 echo "pdftoppm: redhouse survey"
-pdftoppm -r 60 -png -singlefile "$W/drawn/redhouse-fodccag-2026-10-19.pdf" "$W/drawn/redhouse-fodccag"
+pdftoppm -r 200 -png -singlefile "$W/drawn/redhouse-fodccag-2026-10-19.pdf" "$W/drawn/redhouse-fodccag"
 # and its walls (Therion, from the splays), with the same fix as redhouse.svx
 echo "therion: redhouse walls"
 "$PY" "$ROOT/tools/pockettopo.py" th "$W/redhouse-top.th" 1_0@RedEnt,357391,215015,125.3 "$RED"/*.top
