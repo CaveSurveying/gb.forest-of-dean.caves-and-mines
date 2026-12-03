@@ -6,6 +6,12 @@ Slaughter catchment by Symonds Yat, Otter Hole, Miss Grace's Lane, the
 Bearse and Clanna caves, the Doward caves and the mines, with the club's
 original survey notes, scanned.
 
+**See them in 3D: <https://cavesurveying.github.io/gb.forest-of-dean.caves-and-mines/>**,
+under the LiDAR ground and satellite imagery, with routes through the caves, and working
+offline once opened.
+
+[![The Slaughter catchment in 3D: Redhouse Lane Swallet, Big Sink and the rest under the fields by Symonds Yat, coloured by height](docs/images/symondsyat-3d.jpg)](https://cavesurveying.github.io/gb.forest-of-dean.caves-and-mines/symondsyat/3d/)
+
 ## Where the data comes from
 
 This is a copy of the Cave Registry Data Archive's **ForestOfDean** dataset,
@@ -44,15 +50,16 @@ client, but no checkout), commits each one, and doesn't push.
 
 Built from the survey data here by [cave-viewer](https://github.com/CaveSurveying/cave-viewer),
 on every push ([`.github/workflows/build.yml`](.github/workflows/build.yml)), and main's
-published on GitHub Pages: **<https://cavesurveying.github.io/gb.forest-of-dean.caves-and-mines/>**.
-Each run's site is also on its page as an artifact (`site`).
+published on GitHub Pages at **<https://cavesurveying.github.io/gb.forest-of-dean.caves-and-mines/>**.
+Each cave below links to its page and its 3D view (Otter Hole's page is its 3D view); each
+run's site is also on its page as an artifact (`site`).
 
-| | |
-|---|---|
-| **Symonds Yat and the Slaughter** | The whole Slaughter catchment together, 26.8 km: every cave in the club's Compass project, joined by its surface surveys, with Redhouse Lane's resurvey. Each entrance named. |
-| **Slaughter Stream Cave** | 12.5 km, its part of the catchment's build, with walls from its LRUD. |
-| **Redhouse Lane Swallet** | 11.2 km, its PocketTopo resurvey, with walls from its splays, its passages named, and the FoDCCAG survey (19 October 2026, © Mark Tringham and co-authors, CC BY 4.0) as its drawn plan. |
-| **Otter Hole** | 6.6 km, the 1976–78 survey. |
+| | | |
+|---|---|---|
+| **[Symonds Yat and the Slaughter](https://cavesurveying.github.io/gb.forest-of-dean.caves-and-mines/symondsyat/)** | [3D view](https://cavesurveying.github.io/gb.forest-of-dean.caves-and-mines/symondsyat/3d/) | The whole Slaughter catchment together, 26.8 km: every cave in the club's Compass project, joined by its surface surveys, with Redhouse Lane's resurvey. Each entrance named. |
+| **[Slaughter Stream Cave](https://cavesurveying.github.io/gb.forest-of-dean.caves-and-mines/symondsyat/wetsink/)** | [3D view](https://cavesurveying.github.io/gb.forest-of-dean.caves-and-mines/symondsyat/wetsink/3d/) | 12.5 km, its part of the catchment's build, with walls from its LRUD. |
+| **[Redhouse Lane Swallet](https://cavesurveying.github.io/gb.forest-of-dean.caves-and-mines/symondsyat/redhouse/)** | [3D view](https://cavesurveying.github.io/gb.forest-of-dean.caves-and-mines/symondsyat/redhouse/3d/) | 11.2 km, its PocketTopo resurvey, with walls from its splays, its passages named, and the FoDCCAG survey (19 October 2026, © Mark Tringham and co-authors, CC BY 4.0) as its drawn plan. |
+| **Otter Hole** | [3D view](https://cavesurveying.github.io/gb.forest-of-dean.caves-and-mines/otterhole/) | 6.6 km, the 1976–78 survey. |
 
 What they're built from is in [`web/`](web/): cave-viewer's config (`caves.json`), the Survex
 wrappers that fix each survey on the grid, Redhouse's drawn plan and its fit, the notes and the
